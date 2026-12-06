@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="fi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hintavisa</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+
+    <!-- Cloudflare Web Analytics -->
+    <script>
+      if (localStorage.getItem("consent") === "true") {
+        const script = document.createElement("script");
+
+        script.type = "module";
+        script.src = "https://static.cloudflareinsights.com/beacon.min.js";
+        script.setAttribute(
+          "data-cf-beacon",
+          '{"token": "fe13b9e1def84fddbaae6d7dba7b264a"}'
+        );
+
+        document.body.appendChild(script);
+      }
+    </script>
+    
+
+  </body>
+</html>
