@@ -37,8 +37,7 @@ function ProductSearch({ onSelect }: Props) {
       <h2>Tuotehaku</h2>
 
       <p>
-        Hae tuotteita englanniksi, esimerkiksi perfume,
-        shoes tai watch.
+        Hae tuotteita englanniksi.
       </p>
 
       <p className="search-note">
@@ -56,7 +55,7 @@ function ProductSearch({ onSelect }: Props) {
           type="text"
           value={query}
           onChange={event => setQuery(event.target.value)}
-          placeholder="Esim. perfume"
+          placeholder="Esim. shoes"
           required
         />
 

@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="styles.css">
+    <title>Wishlist – Testausraportti</title>
+
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        th, td {
+            border: 1px solid #cccccc;
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #e5ebe3;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Wishlist – Testausraportti</h1>
+
+    <p>Tekijä: Kaia Uttu</p>
+    <p>Testauspäivä: 16.12.2026</p>
+
+    <h2>1. Harjoitustyön kuvaus</h2>
+
+    <p>
+        Wishlist on verkkosovellus, jossa käyttäjä voi luoda
+        oman toivelistan, lisätä ja poistaa tuotteita sekä
+        jakaa listan muille henkilöille linkin avulla.
+        Tuotteita voi lisätä käsin tai hakea ulkoisesta
+        tuoteluettelosta.
+    </p>
+
+    <p>
+        Sovellus on toteutettu Reactilla ja TypeScriptillä.
+        Kirjautumiseen käytetään Firebase Authenticationia
+        ja tietojen tallentamiseen Firestore-tietokantaa.
+        Tuotehaku hyödyntää DummyJSON REST API:a.
+        Sovellus on julkaistu GitHub Pagesissa.
+    </p>
+
+    <h2>2. Toiminnallisuustestaus</h2>
+
+    <table>
+        <tr>
+            <th>Testattava toiminto</th>
+            <th>Tulos</th>
+        </tr>
+        <tr>
+            <td>Kirjautuminen</td>
+            <td>OK</td>
+        </tr>
+        <tr>
+            <td>Uloskirjautuminen</td>
+            <td>OK</td>
+        </tr>
+        <tr>
+            <td>Tuotteiden hakeminen REST API:n kautta</td>
+            <td>OK</td>
+        </tr>
+        <tr>
+            <td>Toiveen lisääminen käsin</td>
+            <td>OK</td>
+        </tr>
+        <tr>
+            <td>Tuotteen lisääminen hakutuloksista</td>
+            <td>OK</td>
+        </tr>
+        <tr>
+            <td>Toiveen poistaminen</td>
+            <td>OK</td>
+        </tr>
+        <tr>
+            <td>Tietojen säilyminen sivun päivityksen jälkeen</td>
+            <td>OK</td>
+        </tr>
+        <tr>
+            <td>Toivelistan jakaminen linkillä</td>
+            <td>OK</td>
+        </tr>
+        <tr>
+            <td>Jakamisen lopettaminen</td>
+            <td>OK</td>
+        </tr>
+    </table>
+
+    <h2>3. Responsiivisuustestaus</h2>
+
+    <p>
+        Sivuston responsiivisuutta testattiin Google Chromen
+        kehittäjätyökaluilla kolmella eri näyttökoolla.
+    </p>
+
+    <table>
+        <tr>
+            <th>Laite</th>
+            <th>Näytön koko</th>
+            <th>Tulos</th>
+        </tr>
+        <tr>
+            <td>Älypuhelin</td>
+            <td>360 × 800 px</td>
+            <td>OK</td>
+        </tr>
+        <tr>
+            <td>Tabletti</td>
+            <td>768 × 1024 px</td>
+            <td>OK</td>
+        </tr>
+        <tr>
+            <td>Tietokone</td>
+            <td>1366 × 768 px</td>
+            <td>OK</td>
+        </tr>
+    </table>
+
+    <p>
+        Etusivun asettelu mukautui eri näyttökokoihin.
+        Navigaatio, tekstit ja hakulomake näkyivät oikein.
+        Vaakasuoraa vieritystä ei havaittu.
+    </p>
+
+    <h2>4. Selaintestaus</h2>
+
+    <table>
+        <tr>
+            <th>Selain</th>
+            <th>Tulos</th>
+        </tr>
+        <tr>
+            <td>Google Chrome</td>
+            <td>OK</td>
+        </tr>
+        <tr>
+            <td>Microsoft Edge</td>
+            <td>OK</td>
+        </tr>
+    </table>
+
+    <p>
+        Sovellus toimi molemmissa testatuissa selaimissa.
+        Molemmat selaimet käyttävät Chromium-selainmoottoria.
+        Muita selaimia ei testattu.
+    </p>
+
+    <h2>5. Latausnopeustestaus</h2>
+
+    <p>
+        Sivuston suorituskykyä testattiin Google Chromen
+        Lighthouse-työkalulla.
+    </p>
+
+    <table>
+        <tr>
+            <th>Mittari</th>
+            <th>Tulos</th>
+        </tr>
+        <tr>
+            <td>Performance</td>
+            <td>100/100</td>
+        </tr>
+        <tr>
+            <td>Accessibility</td>
+            <td>100/100</td>
+        </tr>
+        <tr>
+            <td>Best Practices</td>
+            <td>100/100</td>
+        </tr>
+        <tr>
+            <td>SEO</td>
+            <td>90/100</td>
+        </tr>
+    </table>
+
+    <table>
+        <tr>
+            <th>Suorituskykymittari</th>
+            <th>Tulos</th>
+        </tr>
+        <tr>
+            <td>First Contentful Paint (FCP)</td>
+            <td>0,2 s</td>
+        </tr>
+        <tr>
+            <td>Largest Contentful Paint (LCP)</td>
+            <td>0,4 s</td>
+        </tr>
+        <tr>
+            <td>Total Blocking Time (TBT)</td>
+            <td>0 ms</td>
+        </tr>
+        <tr>
+            <td>Cumulative Layout Shift (CLS)</td>
+            <td>0,018</td>
+        </tr>
+        <tr>
+            <td>Speed Index</td>
+            <td>0,2 s</td>
+        </tr>
+    </table>
+
+    <p>
+        Kaikki mitatut suorituskykymittarit olivat hyvällä
+        tasolla. Ensimmäinen sisältö näkyi 0,2 sekunnissa
+        ja suurin sisältöelementti 0,4 sekunnissa.
+        Tulokset voivat vaihdella laitteen ja
+        verkkoyhteyden mukaan.
+    </p>
+
+    <p>
+        Ensimmäisessä Lighthouse-testissä työkalu ilmoitti,
+        että selaimeen tallennetut tiedot saattoivat
+        vaikuttaa mittaustuloksiin.
+    </p>
+
+    <h2>6. Saavutettavuus</h2>
+
+    <p>
+        Saavutettavuudessa huomioitiin WCAG-ohjeistuksen
+        keskeisiä periaatteita. Sivustolla käytetään
+        selkeitä otsikoita, lomakkeiden nimilappuja,
+        kuvien vaihtoehtoisia tekstejä ja riittävää
+        värikontrastia.
+    </p>
+
+    <p>
+        Sivustoa testattiin myös näppäimistöllä.
+        Linkkien, painikkeiden ja lomakekenttien välillä
+        pystyi liikkumaan Tab-näppäimellä.
+        Valittu elementti erottui näkyvällä reunuksella.
+    </p>
+
+    <p>
+        Lighthouse antoi saavutettavuudesta 100 pistettä.
+        Automaattinen testaus ja näppäimistötestaus eivät
+        kuitenkaan yksin takaa kaikkien WCAG-vaatimusten
+        täyttymistä.
+    </p>
+
+    <h2>7. Nielsenin heuristiikat</h2>
+
+    <table>
+        <tr>
+            <th>Heuristiikka</th>
+            <th>Toteutus</th>
+        </tr>
+        <tr>
+            <td>Järjestelmän tilan näkyvyys</td>
+            <td>Lataus- ja virheilmoitukset.</td>
+        </tr>
+        <tr>
+            <td>Vastaavuus todellisen maailman kanssa</td>
+            <td>Selkeä ja tuttu sanasto.</td>
+        </tr>
+        <tr>
+            <td>Käyttäjän hallinta ja vapaus</td>
+            <td>Lisäämisen peruuttaminen ja jakamisen lopettaminen.</td>
+        </tr>
+        <tr>
+            <td>Yhdenmukaisuus ja standardit</td>
+            <td>Yhtenäiset värit, painikkeet ja lomakkeet.</td>
+        </tr>
+        <tr>
+            <td>Virheiden estäminen</td>
+            <td>Pakollisten kenttien tarkistaminen.</td>
+        </tr>
+        <tr>
+            <td>Tunnistaminen muistamisen sijaan</td>
+            <td>Näkyvä navigaatio ja selkeät toimintojen nimet.</td>
+        </tr>
+        <tr>
+            <td>Käytön joustavuus ja tehokkuus</td>
+            <td>Toiveiden lisääminen käsin tai tuotehaun kautta.</td>
+        </tr>
+        <tr>
+            <td>Esteettinen ja minimalistinen suunnittelu</td>
+            <td>Yksinkertainen ja selkeä käyttöliittymä.</td>
+        </tr>
+        <tr>
+            <td>Virheiden tunnistaminen ja korjaaminen</td>
+            <td>Ymmärrettävät virheilmoitukset.</td>
+        </tr>
+        <tr>
+            <td>Ohjeet ja dokumentaatio</td>
+            <td>Lyhyet ohjetekstit käyttöliittymässä.</td>
+        </tr>
+    </table>
+
+    <h2>8. Yhteenveto</h2>
+
+    <p>
+        Testauksen perusteella sovelluksen keskeiset
+        toiminnot toimivat suunnitellusti.
+        Sivuston käyttöliittymä on yksinkertainen,
+        responsiivinen ja helppokäyttöinen.
+    </p>
+
+    <p>
+        Jatkossa sovellusta voisi kehittää lisäämällä
+        mahdollisuuden muokata olemassa olevia toiveita
+        ja peruuttaa toiveen poistaminen.
+        Myös selaintestausta ja saavutettavuustestausta
+        voisi laajentaa.
+    </p>
+
+    <p>
+        <a href="harjoitustyo/">Avaa Wishlist</a>
+    </p>
+
+    <p>
+        <a href="index.html">Takaisin etusivulle</a>
+    </p>
+
+</body>
+</html>

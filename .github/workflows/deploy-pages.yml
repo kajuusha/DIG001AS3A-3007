@@ -90,7 +90,7 @@ jobs:
       - name: Prepare Pages content
         run: |
           mkdir -p _site/viikko3 _site/viikko4 _site/viikko5 _site/viikko6 _site/harjoitustyo
-          cp index.html styles.css viikko1.html viikko2.html _site/
+          cp index.html styles.css viikko1.html viikko2.html harjoitustyo.html _site/
           cp -R viikko3/dist/. _site/viikko3/
           cp -R viikko4/dist/. _site/viikko4/
           cp -R viikko5/dist/. _site/viikko5/
