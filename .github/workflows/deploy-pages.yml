@@ -79,14 +79,23 @@ jobs:
           VITE_FIREBASE_MESSAGING_ID: ${{ vars.VITE_FIREBASE_MESSAGING_ID }}
           VITE_FIREBASE_APP_ID: ${{ vars.VITE_FIREBASE_APP_ID }}
 
+      - name: Install Harjoitustyo dependencies
+        working-directory: harjoitustyo
+        run: npm ci
+
+      - name: Build Harjoitustyo
+        working-directory: harjoitustyo
+        run: npm run build
+
       - name: Prepare Pages content
         run: |
-          mkdir -p _site/viikko3 _site/viikko4 _site/viikko5 _site/viikko6
+          mkdir -p _site/viikko3 _site/viikko4 _site/viikko5 _site/viikko6 _site/harjoitustyo
           cp index.html styles.css viikko1.html viikko2.html _site/
           cp -R viikko3/dist/. _site/viikko3/
           cp -R viikko4/dist/. _site/viikko4/
           cp -R viikko5/dist/. _site/viikko5/
           cp -R viikko6/dist/. _site/viikko6/
+          cp -R harjoitustyo/dist/. _site/harjoitustyo/
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

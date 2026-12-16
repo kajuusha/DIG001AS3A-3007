@@ -1,0 +1,280 @@
+header {
+  background-color: #e5ebe3;
+  padding: 25px 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0 0 15px;
+  color: #365b42;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+nav a,
+.nav-button {
+  color: #365b42;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav a:hover,
+.nav-button:hover {
+  text-decoration: underline;
+}
+
+.nav-button {
+  background: none;
+  border: none;
+  padding: 0;
+}
+
+.nav-button:hover {
+  background: none;
+}
+
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 25px 20px;
+  text-align: center;
+}
+
+section {
+  margin-bottom: 30px;
+  scroll-margin-top: 20px;
+}
+
+h2 {
+  color: #365b42;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 450px;
+  margin: 20px auto;
+  text-align: left;
+}
+
+form h2,
+form h3 {
+  text-align: center;
+}
+
+label {
+  font-weight: bold;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #999999;
+  border-radius: 4px;
+  background-color: white;
+  color: #333333;
+}
+
+textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+button {
+  background-color: #365b42;
+  color: white;
+  border: 1px solid #365b42;
+  border-radius: 4px;
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #294735;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.secondary-button {
+  background-color: white;
+  color: #365b42;
+}
+
+.secondary-button:hover {
+  background-color: #e5ebe3;
+}
+
+a {
+  color: #365b42;
+}
+
+.wishlist,
+#kirjautuminen {
+  border-top: 1px solid #cccccc;
+  padding-top: 20px;
+}
+
+.list-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.share-list {
+  margin: 0;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.share-link-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.share-link-row input {
+  min-width: 0;
+}
+
+.close-button {
+  background: none;
+  border: none;
+  color: #365b42;
+  font-size: 24px;
+  padding: 5px;
+}
+
+.close-button:hover {
+  background: none;
+  color: #333333;
+}
+
+.wish-list {
+  list-style: none;
+  padding: 0;
+}
+
+.wish-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  background-color: white;
+  border: 1px solid #dddddd;
+  padding: 15px;
+  margin-bottom: 10px;
+}
+
+.wish-info {
+  flex: 1;
+  min-width: 0;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.wish-info h3 {
+  margin: 0 0 10px;
+}
+
+.wish-info p {
+  margin: 5px 0;
+}
+
+.wish-actions {
+  margin-top: 10px;
+}
+
+.wish-image {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+}
+
+.selected-image {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+}
+
+.product-results {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.product-card {
+  background-color: white;
+  border: 1px solid #dddddd;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  overflow-wrap: anywhere;
+}
+
+.product-card img {
+  width: 100%;
+  height: 140px;
+  object-fit: contain;
+}
+
+.product-card button {
+  margin-top: auto;
+}
+
+.search-note {
+  font-size: 14px;
+  color: #555555;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #e5ebe3;
+  color: #365b42;
+  font-size: 14px;
+}
+
+:focus-visible {
+  outline: 3px solid #365b42;
+  outline-offset: 3px;
+}
+
+[role="alert"] {
+  color: #a12626;
+}
+
+@media (max-width: 480px) {
+  nav {
+    gap: 12px;
+  }
+
+  main {
+    padding: 15px;
+  }
+
+  .product-results {
+    grid-template-columns: 1fr;
+  }
+
+  .wish-image {
+    width: 70px;
+    height: 70px;
+  }
+
+  .list-actions {
+    flex-direction: column;
+  }
+}

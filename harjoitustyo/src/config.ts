@@ -1,0 +1,1 @@
+export const OWNER_UID = 'C6Qly3FSOhXPc9ZuxRaWAhBTu5l1'
